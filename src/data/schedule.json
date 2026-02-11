@@ -1,0 +1,39 @@
+[
+  {
+    "day": "Day 0 — Pre-fest",
+    "date": "March 14",
+    "events": [
+      { "time": "2:00 PM", "title": "Roots & Routes Workshop", "venue": "Seminar Hall", "type": "workshop" },
+      { "time": "4:00 PM", "title": "Opening Ceremony Rehearsal", "venue": "Main Arena", "type": "general" },
+      { "time": "6:00 PM", "title": "Registration & Kit Collection", "venue": "Main Foyer", "type": "general" }
+    ]
+  },
+  {
+    "day": "Day 1 — Genesis",
+    "date": "March 15",
+    "events": [
+      { "time": "8:30 AM", "title": "Opening Ceremony — ETERNA Awakens", "venue": "Main Arena", "type": "ceremony" },
+      { "time": "9:00 AM", "title": "EcoHack 2025 Begins", "venue": "Innovation Hub", "type": "hackathon" },
+      { "time": "10:00 AM", "title": "BioBot Arena Qualifier", "venue": "Robo Lab", "type": "competition" },
+      { "time": "11:00 AM", "title": "EcoVerse Design Sprint", "venue": "Creative Studio", "type": "competition" },
+      { "time": "1:00 PM", "title": "Keynote: Future of Sustainable AI", "venue": "Main Arena", "type": "talk" },
+      { "time": "3:00 PM", "title": "Panel: Tech Meets Tradition", "venue": "Seminar Hall", "type": "talk" },
+      { "time": "5:00 PM", "title": "BioBot Arena Finals", "venue": "Robo Lab", "type": "competition" },
+      { "time": "7:00 PM", "title": "Cultural Night — Rhythm of Roots", "venue": "Amphitheatre", "type": "cultural" }
+    ]
+  },
+  {
+    "day": "Day 2 — Bloom",
+    "date": "March 16",
+    "events": [
+      { "time": "9:00 AM", "title": "Neural Nexus AI Challenge", "venue": "Data Center", "type": "competition" },
+      { "time": "9:00 AM", "title": "EcoHack Final Submissions", "venue": "Innovation Hub", "type": "hackathon" },
+      { "time": "10:00 AM", "title": "Green Shield CTF", "venue": "Cyber Lab", "type": "competition" },
+      { "time": "12:00 PM", "title": "Innovation Showcase & Expo", "venue": "Exhibition Hall", "type": "expo" },
+      { "time": "2:00 PM", "title": "Keynote: Building Smart Communities", "venue": "Main Arena", "type": "talk" },
+      { "time": "4:00 PM", "title": "Hackathon Presentations", "venue": "Main Arena", "type": "hackathon" },
+      { "time": "6:00 PM", "title": "Awards & Closing Ceremony", "venue": "Main Arena", "type": "ceremony" },
+      { "time": "8:00 PM", "title": "ETERNA Afterglow Party", "venue": "Amphitheatre", "type": "cultural" }
+    ]
+  }
+]
